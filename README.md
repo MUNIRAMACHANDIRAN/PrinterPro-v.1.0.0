@@ -44,14 +44,6 @@ Every studio supports direct export for the selected size, DPI, color mode, and 
 - **TIFF** (genuine Baseline TIFF 6.0 uncompressed RGB binary with embedded DPI resolution tags)
 - **Print Now** (clean isolated print frame with exact `@page` mm dimensions)
 
-## Pre-Seeded Authorized Accounts
-
-| Role | Username | Password | Access |
-| :--- | :--- | :--- | :--- |
-| **Super Admin** | `admin` | `Admin@123` | Full control (Admin Center, Users, Roles, Studios, Exports) |
-| **Print Operator** | `operator` | `Operator@123` | PVC Studio, Document Studio, Magic Eraser, Printer Settings, Exports |
-| **Staff Viewer** | `viewer` | `Viewer@123` | View-only studios (Export & Admin locked) |
-
 ## Getting Started
 
 ```bash
